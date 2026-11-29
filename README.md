@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/manifold-hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/manifold-hero-light.svg" />
-  <img alt="Sachin Maurya — Equipotential Contours and Barnes-Hut Quadtree" src="./assets/manifold-hero-dark.svg" width="100%" />
+  <img alt="Sachin Maurya — Equipotential Contours and Barnes-Hut Quadtree" src="./assets/manifold-hero-light.svg" width="100%" />
 </picture>
 
 <br/>
@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/harmonic-rule-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/harmonic-rule-light.svg" />
-  <img alt="" src="./assets/harmonic-rule-dark.svg" width="100%" />
+  <img alt="" src="./assets/harmonic-rule-light.svg" width="100%" />
 </picture>
 
 </div>
@@ -44,7 +44,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/harmonic-rule-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/harmonic-rule-light.svg" />
-  <img alt="" src="./assets/harmonic-rule-dark.svg" width="100%" />
+  <img alt="" src="./assets/harmonic-rule-light.svg" width="100%" />
 </picture>
 
 </div>
@@ -57,7 +57,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-triptych-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/systems-triptych-light.svg" />
-  <img alt="Geometric signatures for Barnes-Hut N-Body, AtCoder Analytics, and Poke1PlayerGame" src="./assets/systems-triptych-dark.svg" width="100%" />
+  <img alt="Geometric signatures for Barnes-Hut N-Body, AtCoder Analytics, and Poke1PlayerGame" src="./assets/systems-triptych-light.svg" width="100%" />
 </picture>
 
 </div>
@@ -100,7 +100,7 @@ Deterministic single-player turn-based battle engine built from scratch around a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/harmonic-rule-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/harmonic-rule-light.svg" />
-  <img alt="" src="./assets/harmonic-rule-dark.svg" width="100%" />
+  <img alt="" src="./assets/harmonic-rule-light.svg" width="100%" />
 </picture>
 
 </div>
@@ -113,7 +113,7 @@ Deterministic single-player turn-based battle engine built from scratch around a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cp-telemetry-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/cp-telemetry-light.svg" />
-  <img alt="Codeforces and AtCoder Quantitative Rating Telemetry" src="./assets/cp-telemetry-dark.svg" width="100%" />
+  <img alt="Codeforces and AtCoder Quantitative Rating Telemetry" src="./assets/cp-telemetry-light.svg" width="100%" />
 </picture>
 
 <br/><br/>
@@ -122,7 +122,7 @@ Deterministic single-player turn-based battle engine built from scratch around a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/attractor-colophon-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/attractor-colophon-light.svg" />
-  <img alt="Lorenz Strange Attractor and Golden-Angle Phyllotaxis Spiral" src="./assets/attractor-colophon-dark.svg" width="100%" />
+  <img alt="Lorenz Strange Attractor and Golden-Angle Phyllotaxis Spiral" src="./assets/attractor-colophon-light.svg" width="100%" />
 </picture>
 
 </div>

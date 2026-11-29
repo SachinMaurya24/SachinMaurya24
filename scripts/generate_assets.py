@@ -11,26 +11,30 @@ ATCODER_HANDLE = "Borachii"
 
 THEMES = {
     "dark": {
-        "bg": "#0d1117",
-        "panel": "#161b22",
-        "border": "#30363d",
-        "grid": "#21262d",
-        "text": "#e6edf3",
-        "muted": "#8b949e",
-        "accent": "#58a6ff",
-        "accent2": "#a371f7",
-        "node": "#79c0ff",
+        "bg": "#0b0d11",
+        "panel": "#10141b",
+        "border": "#232a36",
+        "grid": "#1a212e",
+        "text": "#eceae3",
+        "muted": "#8892a0",
+        "accent": "#6da7e8",
+        "accent2": "#a98cf5",
+        "gold": "#d4a95a",
+        "node": "#6da7e8",
+        "fill_opacity": "0.14",
     },
     "light": {
-        "bg": "#fafaf9",
+        "bg": "#f8fafc",
         "panel": "#ffffff",
-        "border": "#d0d7de",
-        "grid": "#eaeef2",
-        "text": "#1f2328",
-        "muted": "#57606a",
-        "accent": "#0969da",
-        "accent2": "#8250df",
-        "node": "#0969da",
+        "border": "#cbd5e1",
+        "grid": "#e2e8f0",
+        "text": "#0f172a",
+        "muted": "#475569",
+        "accent": "#1d4ed8",
+        "accent2": "#6d28d9",
+        "gold": "#b45309",
+        "node": "#1d4ed8",
+        "fill_opacity": "0.14",
     },
 }
 
@@ -136,38 +140,38 @@ def build_quadtree_svg(points, theme_name):
 
     rects = []
     for cx, cy, cw, ch, depth in cells:
-        opacity = max(0.12, 0.55 - depth * 0.07)
+        opacity = max(0.16, 0.55 - depth * 0.07)
         rects.append(
             f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cw:.1f}" height="{ch:.1f}" '
-            f'fill="none" stroke="{t["accent"]}" stroke-opacity="{opacity:.2f}" stroke-width="0.7" />'
+            f'fill="none" stroke="{t["accent"]}" stroke-opacity="{opacity:.2f}" stroke-width="0.75" />'
         )
 
     dots = [
-        f'<circle cx="{px:.1f}" cy="{py:.1f}" r="1.5" fill="{t["node"]}" fill-opacity="0.65" />'
+        f'<circle cx="{px:.1f}" cy="{py:.1f}" r="1.5" fill="{t["node"]}" fill-opacity="0.72" />'
         for px, py in points
     ]
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%">
   <defs>
     <radialGradient id="title-fade-{theme_name}" cx="50%" cy="50%" r="48%">
-      <stop offset="0%" stop-color="{t['bg']}" stop-opacity="0.94" />
-      <stop offset="70%" stop-color="{t['bg']}" stop-opacity="0.72" />
+      <stop offset="0%" stop-color="{t['bg']}" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="{t['bg']}" stop-opacity="0.76" />
       <stop offset="100%" stop-color="{t['bg']}" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect width="{w}" height="{h}" rx="10" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1" />
+  <rect width="{w}" height="{h}" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1" />
   <g>{''.join(rects)}</g>
   <g>{''.join(dots)}</g>
   <rect x="200" y="34" width="560" height="152" rx="12" fill="url(#title-fade-{theme_name})" />
-  <text x="480" y="98" text-anchor="middle" fill="{t['text']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700" letter-spacing="4">SACHIN MAURYA</text>
-  <text x="480" y="128" text-anchor="middle" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="1.5">C++20 SYSTEMS  ·  PHYSICS SIMULATIONS  ·  QUANTITATIVE MODELING</text>
-  <text x="480" y="156" text-anchor="middle" fill="{t['accent']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1">FIG. 01 — BARNES-HUT QUADTREE SUBDIVISION · N = {len(points)} COMMIT NODES · θ = 0.5</text>
+  <text x="480" y="98" text-anchor="middle" fill="{t['text']}" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" letter-spacing="6">SACHIN MAURYA</text>
+  <text x="480" y="128" text-anchor="middle" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5">C++20 SYSTEMS  ·  PHYSICS SIMULATIONS  ·  QUANTITATIVE MODELING</text>
+  <text x="480" y="156" text-anchor="middle" fill="{t['gold']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1">FIG. 01 — BARNES-HUT QUADTREE SUBDIVISION · N = {len(points)} COMMIT NODES · θ = 0.5</text>
 </svg>
 """
 
 
 # ---------------------------------------------------------
-# 2. QUANT-STYLE CP TELEMETRY SVG
+# 2. QUANT-STYLE CP TELEMETRY SVG (UNIFIED MONOGRAPH PLATE)
 # ---------------------------------------------------------
 def get_cf_ratings(handle):
     try:
@@ -216,6 +220,17 @@ def compute_quant_metrics(ratings):
     }
 
 
+def corner_brackets(x0, y0, w, h, color, size=6):
+    x1, y1 = x0 + w, y0 + h
+    return (
+        f'<path d="M {x0} {y0 + size} L {x0} {y0} L {x0 + size} {y0} '
+        f'M {x1 - size} {y0} L {x1} {y0} L {x1} {y0 + size} '
+        f'M {x0} {y1 - size} L {x0} {y1} L {x0 + size} {y1} '
+        f'M {x1 - size} {y1} L {x1} {y1} L {x1} {y1 - size}" '
+        f'fill="none" stroke="{color}" stroke-width="1.2" stroke-opacity="0.85" />'
+    )
+
+
 def render_panel(title, handle, ratings, x0, y0, pw, ph, stroke_color, t):
     stats = compute_quant_metrics(ratings)
     px, py, plot_w, plot_h = x0 + 24, y0 + 62, pw - 48, 86
@@ -241,7 +256,7 @@ def render_panel(title, handle, ratings, x0, y0, pw, ph, stroke_color, t):
         area_str = f"{px:.1f},{py + plot_h:.1f} {poly_str} {px + plot_w:.1f},{py + plot_h:.1f}"
         last_x, last_y = pts[-1]
         series_svg = (
-            f'<polygon points="{area_str}" fill="{stroke_color}" fill-opacity="0.12" />'
+            f'<polygon points="{area_str}" fill="{stroke_color}" fill-opacity="{t["fill_opacity"]}" />'
             f'<polyline points="{poly_str}" fill="none" stroke="{stroke_color}" stroke-width="2" />'
             f'<circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="3.5" fill="{stroke_color}" />'
         )
@@ -255,10 +270,11 @@ def render_panel(title, handle, ratings, x0, y0, pw, ph, stroke_color, t):
 
     return f"""
   <g>
-    <rect x="{x0}" y="{y0}" width="{pw}" height="{ph}" rx="8" fill="{t['panel']}" stroke="{t['border']}" stroke-width="1" />
-    <text x="{x0 + 24}" y="{y0 + 30}" fill="{t['text']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">{title}</text>
-    <text x="{x0 + pw - 24}" y="{y0 + 30}" text-anchor="end" fill="{stroke_color}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">@{handle}  ·  n={len(ratings)}</text>
-    <text x="{x0 + 24}" y="{y0 + 48}" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">RATING {stats['cur']}   |   PEAK {stats['peak']}</text>
+    <rect x="{x0}" y="{y0}" width="{pw}" height="{ph}" fill="{t['panel']}" stroke="{t['border']}" stroke-width="0.9" />
+    {corner_brackets(x0, y0, pw, ph, stroke_color)}
+    <text x="{x0 + 24}" y="{y0 + 30}" fill="{t['text']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8">{title}</text>
+    <text x="{x0 + pw - 24}" y="{y0 + 30}" text-anchor="end" fill="{stroke_color}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">@{handle}  ·  n={len(ratings)}</text>
+    <text x="{x0 + 24}" y="{y0 + 48}" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.5">RATING {stats['cur']}   |   PEAK {stats['peak']}</text>
     {''.join(grid_lines)}
     {series_svg}
     <line x1="{x0 + 24}" y1="{y0 + 166}" x2="{x0 + pw - 24}" y2="{y0 + 166}" stroke="{t['grid']}" stroke-width="1" />
@@ -272,13 +288,13 @@ def build_telemetry_svg(cf_ratings, ac_ratings, theme_name):
     t = THEMES[theme_name]
     w, h = 960, 250
     updated = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d UTC")
-    left = render_panel("CODEFORCES SERIES", CF_HANDLE, cf_ratings, 16, 36, 456, 200, t["accent"], t)
-    right = render_panel("ATCODER SERIES", ATCODER_HANDLE, ac_ratings, 488, 36, 456, 200, t["accent2"], t)
+    left = render_panel("CODEFORCES SERIES", CF_HANDLE, cf_ratings, 16, 34, 456, 200, t["accent"], t)
+    right = render_panel("ATCODER SERIES", ATCODER_HANDLE, ac_ratings, 488, 34, 456, 200, t["accent2"], t)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%">
-  <rect width="{w}" height="{h}" rx="10" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1" />
-  <text x="20" y="23" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1">FIG. 02 — COMPETITIVE PROGRAMMING TIME-SERIES TELEMETRY</text>
-  <text x="{w - 20}" y="23" text-anchor="end" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">UPDATED {updated}</text>
+  <rect width="{w}" height="{h}" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1" />
+  <text x="16" y="21" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">PLATE III — COMPETITIVE PROGRAMMING TIME-SERIES TELEMETRY</text>
+  <text x="{w - 16}" y="21" text-anchor="end" fill="{t['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">UPDATED {updated}</text>
   {left}
   {right}
 </svg>
