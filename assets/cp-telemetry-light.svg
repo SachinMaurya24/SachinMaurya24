@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="100%">
   <rect width="960" height="250" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
   <text x="16" y="21" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">PLATE III — COMPETITIVE PROGRAMMING TIME-SERIES TELEMETRY</text>
-  <text x="944" y="21" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">UPDATED 2026-12-07 UTC</text>
+  <text x="944" y="21" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">UPDATED 2026-12-08 UTC</text>
   
   <g>
     <rect x="16" y="34" width="456" height="200" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9" />
