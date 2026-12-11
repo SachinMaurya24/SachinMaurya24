@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="100%">
   <rect width="960" height="250" fill="#0b0d11" stroke="#232a36" stroke-width="1" />
   <text x="16" y="21" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">PLATE III — COMPETITIVE PROGRAMMING TIME-SERIES TELEMETRY</text>
-  <text x="944" y="21" text-anchor="end" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">UPDATED 2026-12-10 UTC</text>
+  <text x="944" y="21" text-anchor="end" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">UPDATED 2026-12-11 UTC</text>
   
   <g>
     <rect x="16" y="34" width="456" height="200" fill="#10141b" stroke="#232a36" stroke-width="0.9" />
@@ -22,11 +22,11 @@
     <path d="M 488 40 L 488 34 L 494 34 M 938 34 L 944 34 L 944 40 M 488 228 L 488 234 L 494 234 M 938 234 L 944 234 L 944 228" fill="none" stroke="#a98cf5" stroke-width="1.2" stroke-opacity="0.85" />
     <text x="512" y="64" fill="#eceae3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8">ATCODER SERIES</text>
     <text x="920" y="64" text-anchor="end" fill="#a98cf5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">@Borachii  ·  n=8</text>
-    <text x="512" y="82" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.5">RATING 543   |   PEAK 543</text>
+    <text x="512" y="82" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.5">RATING 544   |   PEAK 544</text>
     <line x1="512" y1="96.0" x2="920" y2="96.0" stroke="#1a212e" stroke-width="1" stroke-dasharray="3,3" /><line x1="512" y1="124.7" x2="920" y2="124.7" stroke="#1a212e" stroke-width="1" stroke-dasharray="3,3" /><line x1="512" y1="153.3" x2="920" y2="153.3" stroke="#1a212e" stroke-width="1" stroke-dasharray="3,3" /><line x1="512" y1="182.0" x2="920" y2="182.0" stroke="#1a212e" stroke-width="1" stroke-dasharray="3,3" />
-    <polygon points="512.0,182.0 512.0,182.0 570.3,165.6 628.6,141.9 686.9,123.1 745.1,137.6 803.4,122.1 861.7,113.4 920.0,96.0 920.0,182.0" fill="#a98cf5" fill-opacity="0.14" /><polyline points="512.0,182.0 570.3,165.6 628.6,141.9 686.9,123.1 745.1,137.6 803.4,122.1 861.7,113.4 920.0,96.0" fill="none" stroke="#a98cf5" stroke-width="2" /><circle cx="920.0" cy="96.0" r="3.5" fill="#a98cf5" />
+    <polygon points="512.0,182.0 512.0,182.0 570.3,165.6 628.6,142.0 686.9,123.2 745.1,137.6 803.4,122.2 861.7,113.5 920.0,96.0 920.0,182.0" fill="#a98cf5" fill-opacity="0.14" /><polyline points="512.0,182.0 570.3,165.6 628.6,142.0 686.9,123.2 745.1,137.6 803.4,122.2 861.7,113.5 920.0,96.0" fill="none" stroke="#a98cf5" stroke-width="2" /><circle cx="920.0" cy="96.0" r="3.5" fill="#a98cf5" />
     <line x1="512" y1="200" x2="920" y2="200" stroke="#1a212e" stroke-width="1" />
-    <text x="512" y="222" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">μ(Δr): <tspan fill="#eceae3" font-weight="600">+76.3</tspan></text>
+    <text x="512" y="222" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">μ(Δr): <tspan fill="#eceae3" font-weight="600">+76.4</tspan></text>
     <text x="716.0" y="222" text-anchor="middle" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">σ(Δr): <tspan fill="#eceae3" font-weight="600">72.6</tspan></text>
     <text x="920" y="222" text-anchor="end" fill="#8892a0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">MAX DD: <tspan fill="#eceae3" font-weight="600">-90</tspan></text>
   </g>
